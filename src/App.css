@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #1e1e3f, #2b1055);
+  color: white;
+}
+
+.splash {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #6a5acd, #1e1e3f);
+}
+
+.splash h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+.splash p {
+  opacity: 0.8;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #6a5acd;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.card h3 {
+  margin: 0;
+}
+
+select {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.delete {
+  background: transparent;
+  font-size: 18px;
+}
+
+.empty {
+  text-align: center;
+  opacity: 0.6;
+}
